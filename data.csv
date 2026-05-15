@@ -1,0 +1,39 @@
+text,smiles,label
+anti inflammatory,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,1
+toxic compound,CN1CCC[C@H]1c2cccnc2,0
+simple alcohol,CCO,1
+non drug hydrocarbon,CCCC,0
+painkiller drug,CC(=O)OC1=CC=CC=C1C(=O)O,1
+anti inflammatory,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,1
+toxic compound,CN1CCC[C@H]1c2cccnc2,1
+simple alcohol,CCO,0
+non drug hydrocarbon,CCCC,0
+benzene solvent,C1=CC=CC=C1,1
+ethanol fuel,CCO,0
+methane gas,C,0
+chloroform solvent,ClC(Cl)Cl,1
+formaldehyde, C=O,1
+acetic acid,CC(=O)O,0
+aspirin,CC(=O)OC1=CC=CC=C1C(=O)O,0
+ibuprofen,CC(C)CC1=CC=C(C=C1)C(C)C(=O)O,0
+nicotine,CN1CCC[C@H]1c2cccnc2,1
+caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C,0
+ammonia,N,1
+carbon dioxide,O=C=O,0
+sodium cyanide,C#N,1
+phenol,C1=CC=C(C=C1)O,1
+propane,CCC,0
+butanol,CCCCO,0
+hydrogen peroxide,OO,1
+sulfuric acid,OS(=O)(=O)O,1
+glucose,C(C1C(C(C(C(O1)O)O)O)O)O,0
+ethanol (drinking alcohol),CCO,0
+paracetamol (acetaminophen) pain reliever,CC(=O)NC1=CC=C(O)C=C1,0
+water,O,0
+sodium chloride (table salt),[Na+].[Cl-],0
+methanol (toxic wood alcohol),CO,1
+hydrogen cyanide (highly toxic gas),C#N,1
+dopamine (neurotransmitter),C1=CC(=C(C=C1CCN)O)O,0
+serotonin (neurotransmitter),C1=CC2=C(C=C1O)C(=CN2)CCN,0
+penicillin G (antibiotic),CC1(C(N2C(S1)C(C2=O)NC(=O)CC3=CC=CC=C3)C(=O)O)C,0
+tnt (explosive),CC1=C(C=C(C=C1[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-],1
